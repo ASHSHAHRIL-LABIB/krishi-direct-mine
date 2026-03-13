@@ -1,0 +1,75 @@
+.register-page{
+    background-image: url("/bg.jpg");
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 80px; 
+    position: relative;
+    color: white;
+    text-align: center;
+}
+
+.picture{
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(6px);
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.picpad{
+    position: relative;
+    z-index: 10;
+}
+
+.reghead{
+    position: relative;
+    z-index: 10;
+    color: white;
+    text-align: center;
+    max-width: 600px;
+    padding: 10px;
+    z-index: 10;
+}
+
+.picpad .register-form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px;
+}
+
+.picpad .register-form input:not([type="radio"]){
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+.role-select{
+    display: flex;
+    gap: 20px;   
+    justify-content: center;
+}
+
+.picpad .register-form button{
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border-color: #021208;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.picpad .register-form button:hover{
+    background-color: #061d0d;
+}
+
+.error {
+  color: red;
+  margin: 5px 0;
+  font-size: 14px;
+  text-align: center;
+}

@@ -1,0 +1,180 @@
+.products-page{
+    display: flex;
+    gap: 20px;
+}
+
+.left-panel{
+    flex: 1;    
+/*flex-grow: 1 → This element will grow to take up available space in the flex container.
+flex-shrink: 1 → It can shrink if necessary when space is tight.
+flex-basis: 0% → Its starting size is treated as 0, and then it grows based on available space.
+*/
+}
+
+.add-product2 {
+    width: 250px;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    z-index: 10;
+}
+
+.search-box{
+    width: 75%;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    margin-top: 12px;
+    margin-left: 8px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.product-top{
+    display: flex;
+    justify-content: space-between;
+/*
+ Place the first child at the start, the last child at the end, and distribute equal space between all the children in between.
+ */
+    align-items: center;
+}
+
+.order-btn{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.products-list{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-left: 8px;
+}
+
+.product-card{
+    position: relative;
+    padding: 10px 14px;
+    background: #2b2b2b;
+    color: white;
+    width: 250px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.product-name{
+    font-weight: 600;
+}
+
+.product-details{
+    display: none;
+    position: absolute;
+    left: 105%;
+    top: 0;
+    background: #111;
+    padding: 10px;
+    border-radius: 6px;
+    width: 260px;
+    font-size: 14px;
+    z-index: 10;
+}
+
+.product-card:hover .product-details{
+    display: block;
+}
+
+.pagination{
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.pagination button{
+    background: #2b2b2b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s ease;
+}
+
+.pagination button:hover:not(:disabled){
+/*:not(:disabled) → ensures this style only applies if the button is */
+    background: #444;
+}
+
+.pagination button:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pagination span{
+    color: white;
+    font-weight: 600;
+}
+
+/*
+.ai-panel{
+    width: 350px;
+    min-height: 400px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 0 20px;
+}
+
+.ai-result{
+    margin-top: 15px;
+    padding: 10px;
+    background: #f5f5f5;
+    min-height: 200px;
+}
+*/
+
+.right-panel{
+    width: 260px;
+    background: #1f1f1f;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    height: fit-content;
+    position: sticky;
+    top: 20px;
+    margin-right: 8px;
+}
+
+.order-btn{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.selected-list{
+    padding-left: 16px;
+}
+
+.empty{
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.error{
+    text-align: center;
+    color: #ff9e9e;
+    margin-bottom: 20px;
+}

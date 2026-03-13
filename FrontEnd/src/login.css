@@ -1,0 +1,66 @@
+.login-page {
+    background-image: url("/bg.jpg");
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    /*background: #242424;*/
+    color: white;
+    text-align: center;
+}
+
+.picture{
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(6px);
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.picpad{
+    position: relative;
+    z-index: 10;
+}
+
+.loghead{
+  position: relative;
+  z-index: 10;
+  color: white;
+  text-align: center;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.picpad .login-form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 300px; 
+}
+
+/*
+gap defines the space between flex items (or grid items).
+In your case, .login-form is a flex container with flex-direction: column, so its children (the inputs, error message, and button) are stacked vertically.
+gap: 15px; means there will be 15px of space between each child element inside .login-form.
+*/
+
+.picpad .login-form input{
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+.picpad .login-form button{
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    background-color: #021208;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.picpad .login-form button:hover{
+    background-color: #061d0d;
+}

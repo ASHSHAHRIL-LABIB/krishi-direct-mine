@@ -1,0 +1,91 @@
+.add-product{
+    background-image: url("/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+.picture{
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.picpad{
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.08);         /*0.08 = very faint, almost transparent white overlay*/
+    border-radius: 12px;
+    padding: 28px 26px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/*
+0 → no horizontal offset (shadow centered horizontally)
+10px → shadow shifted 10px down
+30px → blur radius (softness of the shadow edges)
+*/
+
+.header{
+    position: absolute;
+    top: 40px;
+    z-index: 10;
+    text-align: center;
+}
+
+.header h1{
+    margin: 0;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.product-form{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.product-form input{
+    padding: 12px 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+.product-form button{
+    margin-top: 8px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none; 
+    background: #1c8f3a;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.product-form button:hover{
+    background-color: #156e2c;
+}
+
+.product-form button:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.error {
+  color: red;
+  margin: 5px 0;
+  font-size: 14px;
+  text-align: center;
+}
